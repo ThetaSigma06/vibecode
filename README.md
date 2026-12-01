@@ -72,8 +72,7 @@ npm run dev
 ## Project Structure
 
 ```text
-├── electron/                # Electron desktop wrapper
-│   └── main.cjs
+
 ├── client/                  # React + Vite frontend
 │   ├── src/
 │   │   ├── components/
